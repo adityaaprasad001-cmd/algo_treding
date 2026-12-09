@@ -1,0 +1,30 @@
+export const DESIGN_TOKENS = {
+  colors: {
+    background: '#0E1116',
+    surface: '#12161D',
+    selectedSurface: '#1A1F28',
+    hoverSurface: '#161B24',
+    border: '#232833',
+    primaryText: '#E6E9EF',
+    secondaryText: '#9AA3B2',
+    accent: '#4C8DFF',
+    profit: '#3DD68C',
+    profitFill: '#1F7A52',
+    loss: '#FF7A6E',
+    lossFill: '#B3433D',
+    warning: '#F5A524',
+  },
+  typography: {
+    primaryFont: 'Inter',
+    monoFont: 'JetBrains Mono',
+    baseSize: '14px',
+    titleSize: '22px',
+    labelSize: '11px',
+  },
+  geometry: {
+    gridUnit: 4,
+    cardRadius: 8,
+    minControlHeight: 44,
+    sidebarWidth: 220,
+  },
+};
